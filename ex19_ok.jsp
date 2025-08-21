@@ -1,0 +1,14 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<!-- ex19_ok.jsp -->
+	<h1>결과</h1>
+	<p>아이디: <%= request.getParameter("num") %></p>
+</body>
+</html>

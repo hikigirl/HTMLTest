@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ex20_form</title>
+</head>
+<body>
+	<h3>입력컨트롤</h3>
+	<form method="get" action="ex19_ok.jsp">
+		텍스트박스(단일라인): <input type="text" name="data" id="data" class="data" size="10" maxlength="5" accesskey="s" tabindex="1"><br>
+		<input type="text" tabindex="3"><br>
+		<input type="text" tabindex="2"><br>
+		<hr>
+		암호 상자: <input type="password" name="pw">
+		<hr>
+		텍스트박스(다중라인):<textarea cols="50" rows="10">
+ㅎㅇㅎㅇ
+둘
+셋</textarea>
+		<hr>
+		체크박스: <input type="checkbox">
+		
+		<h2>약관</h2>
+		<input type="checkbox" id="cd1"> <label for="cd1">약관에 동의합니다.</label><br>
+		<label><input type="checkbox"> 약관에 동의합니다.</label>
+		
+		<hr>
+		<h2>라디오버튼</h2>
+		<input type="radio" name="rb1" id="cd2"> <label for="cd2">남자</label><br>
+		<input type="radio" name="rb1" id="cd3"> <label for="cd3">여자</label><br>
+		
+		<hr>
+		취미: 
+		<input type="checkbox"> 독서
+		<input type="checkbox"> 운동
+		<input type="checkbox"> 코딩
+		
+		<br>
+		취미:
+		<input type="radio" name="rb2"> 독서
+		<input type="radio" name="rb2"> 운동
+		<input type="radio" name="rb2"> 코딩
+		
+		<hr>
+		<h2>셀렉트박스(콤보박스, 드롭다운리스트)</h2>
+		선택(단일): 
+		<select size="5">
+			<option>강아지</option>
+			<option selected>고양이</option>
+			<option>병아리</option>
+		</select> <br>
+		
+		선택(단일): 
+		<select size=5 multiple>
+			<option>강아지</option>
+			<option selected>고양이</option>
+			<option selected>병아리</option>
+		</select>
+		<hr>
+		
+		<select>
+			<option disabled>---포유류---</option>
+			<option>강아지</option>
+			<option>고양이</option>
+			<option>돼지</option>
+			<option disabled>---파충류---</option>
+			<option>거북이</option>
+			<option>도마뱀</option>
+			<option disabled>---곤충류---</option>
+			<option>메뚜기</option>
+			<option>귀뚜라미</option>
+			<option>매미</option>
+		</select>
+		<hr>
+		<select>
+			<optgroup label="포유류">
+				<option>강아지</option>
+				<option>고양이</option>
+				<option>돼지</option>
+			</optgroup>
+			<optgroup label="파충류">
+				<option>거북이</option>
+				<option>도마뱀</option>
+			</optgroup>
+			<optgroup label="곤충류">
+				<option>메뚜기</option>
+				<option>귀뚜라미</option>
+				<option>매미</option>
+			</optgroup>
+		</select>
+		
+		<hr>
+		파일 선택: <input type="file">
+		
+		<hr>
+		히든 태그: <input type="hidden" name="num" value="100">
+		<hr>
+		<h3>버튼류</h3>
+		전송버튼: <input type="submit" value="전송하기"><br>
+		취소버튼: <input type="reset" value="초기화"><br>
+		이미지버튼(submit): <input type="image" src="images/catty01.png"><br>
+		그냥버튼: <input type="button" value="버튼" onclick="alert('안녕요');"><br>
+		그냥버튼: <input type="button" value="버튼" onclick="location.href='https://naver.com';"><br>
+		그냥버튼: <input type="button" value="버튼" onclick="this.form.submit();"><br>
+		<hr>
+		<button type="submit">전송</button>
+		<button type="reset">리셋</button>
+		<button type="button">그냥</button>
+		
+		<hr>
+		<button type="button">
+			<img alt="" src="images/bullet10.png">
+			<!-- <img alt="" src="images/catty01.png"> -->
+			글쓰기
+		
+		</button>
+		
+		<hr>
+		<input type="submit" value="보내기">
+		
+	</form>
+
+</body>
+</html>
